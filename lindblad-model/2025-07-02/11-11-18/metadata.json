@@ -1,0 +1,21 @@
+{
+    "keys": [
+        "result_array",
+        "result_ref_array",
+        "gamma1_array",
+        "omega_rabi_array",
+        "fwhm_array",
+        "gamma2_array",
+        "tlist",
+        "contrast",
+        "int_contrast",
+        "max_contrast",
+        "current_array",
+        "T1_array",
+        "T2_array",
+        "FWHMf_array",
+        "T2star_array"
+    ],
+    "experiment": "feberi_sim",
+    "sweep_order": "gamma1, omega_rabi, fwhm, gamma2"
+}

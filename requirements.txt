@@ -1,0 +1,10 @@
+# Reproduces the Python 3.8.18 notebook environment used by this project.
+ipykernel==6.29.5
+ipython==8.12.2
+jupyterlab==4.2.5
+matplotlib==3.7.5
+numpy==1.24.4
+pandas==2.0.3
+qutip==5.0.1
+scipy==1.10.1
+seaborn==0.13.2
