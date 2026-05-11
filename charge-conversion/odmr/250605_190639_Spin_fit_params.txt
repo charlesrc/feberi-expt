@@ -1,0 +1,12 @@
+
+Functional form used for the fit:
+Sum of 1 Lorentzians
+
+Fitted Parameters with Standard Deviations:
+A1: 0.77598 ± inf
+x01: 2.8697 ± inf
+gamma1: 0.011087 ± inf
+A2: 1 ± inf
+x02: 2.89 ± inf
+gamma2: 0.04 ± inf
+offset: -0.14098 ± inf
